@@ -1,1 +1,1 @@
-**Cannon Barnett (Graduate student in Entomology)** - Cannon is an incoming student, starting officially in the Fall of 2026; welcome Cannon!
+**Cannon Barnett (Graduate student in Entomology)** - Cannon started in the lab officially in the Fall of 2026, and is developing questions about the resilience of insect flight capacity to environmental stressors. 
